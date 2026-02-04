@@ -1,0 +1,2 @@
+usage: wc
+Print newline, word, and byte counts for standard input.
